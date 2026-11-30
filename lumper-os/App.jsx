@@ -26,9 +26,10 @@ const SEED_JOBS = [
   { id: 14, date: '2026-11-25', company: 'TAS Refrigerated Distribution', containerId: 'MSDU9003000', pieces: null, basePay: 55.00,  multiplier: '',    address: '18 Abacus Road, Brampton', additives: [],                                          status: 'pending' },
   { id: 15, date: '2026-11-25', company: 'TAS Refrigerated Distribution', containerId: 'SZLU9256315', pieces: null, basePay: 55.00,  multiplier: '',    address: '18 Abacus Road, Brampton', additives: [],                                          status: 'pending' },
   { id: 16, date: '2026-11-26', company: 'TAS Refrigerated Distribution', containerId: 'TEMU9143097', pieces: 2040, basePay: 55.00,  multiplier: '',    address: '18 Abacus Road, Brampton', additives: ['Double Wrap','Interlock','Labels Out','High Cube'], status: 'pending' },
+  { id: 17, date: '2026-11-30', company: 'DHL Ironside',                  containerId: 'TRIU8494999', pieces: 1728, basePay: 120.00, multiplier: '',    address: '100 Ironside Drive, Brampton', additives: [],                                          status: 'pending' },
 ];
 
-const SEED_VERSION = 10;
+const SEED_VERSION = 11;
 
 function loadJobs() {
   try {
