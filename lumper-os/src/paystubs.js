@@ -1,5 +1,6 @@
 // Pay stubs from Canada Lumper Services (CLS Accounts remittance advice emails).
 // Loaded from Alvin's Gmail on 2026-11-24: 36 stubs, Apr 11 – Nov 23, 2026.
+// 37th stub added 2026-12-01 from the Nov 27 remittance advice (period Nov 13–19).
 // Net equals gross on every stub (no deductions). Source list:
 // ~/workspace/lumper-tracker/paystubs-found.md
 export const PAYSTUBS = [
@@ -39,6 +40,7 @@ export const PAYSTUBS = [
   { ref: '20261030-20261105', periodStart: '2026-10-30', periodEnd: '2026-11-05', payDate: '2026-11-13', gross: 552.50, net: 552.50 },
   { ref: '20261106-20261112', periodStart: '2026-11-06', periodEnd: '2026-11-12', payDate: '2026-11-20', gross: 130.00, net: 130.00 },
   { ref: '20261109-20261123', periodStart: '2026-11-09', periodEnd: '2026-11-23', payDate: '2026-11-23', gross: 95.00, net: 95.00 },
+  { ref: '20261113-20261119', periodStart: '2026-11-13', periodEnd: '2026-11-19', payDate: '2026-11-27', gross: 890.00, net: 890.00 },
 ];
 
 // Sum of the stub documents. Note: several pay periods overlap (separate job
